@@ -1,0 +1,127 @@
+{
+  "lang": "en",
+  "page_format": "a4",
+  "candidate": {
+    "name": "Hardik Sankhla",
+    "phone": "+91-9024317887",
+    "email": "datascientist.hardiksankhla@gmail.com",
+    "linkedin": {
+      "url": "https://linkedin.com/in/hardik-sankhla",
+      "display": "linkedin.com/in/hardik-sankhla"
+    },
+    "github": {
+      "url": "https://github.com/hardik-sankhla",
+      "display": "github.com/hardik-sankhla"
+    },
+    "location": "Jodhpur, India",
+    "photo": "",
+    "photo_style": "rounded"
+  },
+  "sections": {
+    "summary": "Professional Summary",
+    "competencies": "Core Competencies",
+    "experience": "Work Experience",
+    "projects": "Flagship Projects",
+    "education": "Education",
+    "certifications": "Certifications",
+    "skills": "Technical Skills"
+  },
+  "summary": "Forward Deployed AI Engineer specializing in customer integrations, API bridging, and agent platform deployment. Experienced in rapidly taking AI prototypes to production, mapping client workflows, instrumenting observability, and building reliable end-to-end data pipelines.",
+  "competencies": [
+    "Customer Integration Engineering",
+    "Agent Platform Configuration",
+    "API & Workflow Automation",
+    "Full-Stack Python & UI",
+    "Document AI & Structured Data",
+    "Production Root-Cause Analysis"
+  ],
+  "experience": [
+    {
+      "company": "GyanNetra",
+      "role": "AI Engineer (Production Systems & Observability)",
+      "location": "Remote / Hybrid",
+      "dates": "Sep 2025 - Feb 2026 & Nov 2024 - Apr 2025",
+      "bullets": [
+        "Architected core FastAPI backend and asynchronous worker pipelines handling distributed AI workflows with Celery and RabbitMQ.",
+        "Instrumented complete LGTM observability stack (Loki, Grafana, Tempo, Mimir) and OpenTelemetry distributed tracing to monitor agent latency, cost, and execution bottlenecks.",
+        "Maintained and optimized PostgreSQL schema, Redis Streams caching, and Dockerized microservices with multi-stage production builds.",
+        "Conducted root-cause analysis and performance tuning across non-deterministic LLM pipeline runs."
+      ]
+    },
+    {
+      "company": "School of AI",
+      "role": "AI Platform Participant & Fellow",
+      "location": "Remote",
+      "dates": "Apr 2025 - Sep 2025",
+      "bullets": [
+        "Developed end-to-end multi-agent orchestration frameworks with human-in-the-loop (HITL) workflows, custom tooling, and evaluation suites.",
+        "Built production RAG pipelines with ChromaDB, hybrid retrieval, and automated benchmark scoring."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "relay-connect",
+      "badge": "Open Source",
+      "tech": "Python, AsyncIO, Multi-Agent Protocols",
+      "description": "Multi-agent communication framework featuring message routing, state synchronization, structured JSON schema validation, and HITL escalation protocols."
+    },
+    {
+      "name": "agent_observatory",
+      "badge": "Production Tooling",
+      "tech": "Python, OpenTelemetry, Grafana, FastAPI",
+      "description": "Observability and debugging runtime for AI agents providing distributed call tracing, token cost metrics, run replay, and regression detection."
+    },
+    {
+      "name": "AiOS",
+      "badge": "Agent Runtime",
+      "tech": "Python, LangChain, Tool Calling, Memory Management",
+      "description": "Modular AI agent operating runtime with dynamic tool registry, long-term memory management, and structured execution loops."
+    },
+    {
+      "name": "OpportunityOS",
+      "badge": "Career Ops Platform",
+      "tech": "Python, FastAPI, Playwright, LLM Orchestration",
+      "description": "Autonomous career operations platform automating job scanning, ATS parsing, multi-dimensional evaluation, and resume customization."
+    }
+  ],
+  "education": [
+    {
+      "title": "B.Tech in Computer Science & Engineering (Data Science)",
+      "org": "JIET / Bikaner Technical University",
+      "year": "2021 - 2025",
+      "description": "Focused on Distributed Systems, Machine Learning, and Software Architecture."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "AWS Cloud Practitioner Training",
+      "org": "LinuxWorld Informatics",
+      "year": "2023"
+    },
+    {
+      "title": "Frontend Web Development",
+      "org": "SEED Infotech",
+      "year": "2023"
+    },
+    {
+      "title": "Advanced AI/ML Curriculum",
+      "org": "School of AI",
+      "year": "2025"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Agentic & LLMOps",
+      "items": "LangChain, LangGraph, Ollama, ChromaDB, RAGAS, Tool Calling, Structured Outputs, Evals"
+    },
+    {
+      "category": "Backend & Systems",
+      "items": "Python (FastAPI, AsyncIO), PostgreSQL, Redis, RabbitMQ, Celery, REST APIs"
+    },
+    {
+      "category": "Infrastructure & Observability",
+      "items": "Docker, LGTM Stack (Loki, Grafana, Tempo, Mimir), OpenTelemetry, AWS, Linux"
+    }
+  ]
+}

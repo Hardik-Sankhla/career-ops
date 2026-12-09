@@ -418,3 +418,14 @@ One TSV file per evaluation at `batch/tracker-additions/{num}-{company-slug}.tsv
 - No markdown bold (`**`) in status field
 - No dates in status field (use the date column)
 - No extra text (use the notes column)
+
+---
+
+## Engineering Workspace
+
+This project delegates its core capabilities (github, testing, agents, etc.) to the `engineering/` workspace.
+
+When operating in this project:
+1. Treat `/mnt/Storage/Career/engineering` as the source of truth for reusable capabilities.
+2. Rely on the `career-ops` specific configuration in `career-ops/package.json` for task execution.
+3. Obey the data contracts in `CAREEROPS_USER_DATA_REQUIREMENTS.md`.
